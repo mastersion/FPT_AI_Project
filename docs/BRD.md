@@ -46,6 +46,6 @@ The recruiter owns the hiring decision. QUAN leads requirements, scoring rules a
 | How closely do results match human judgments? | By role and method, compare mean absolute score error, false positives, false negatives and exact rank agreement including ties. | Set NFR5 thresholds before viewing results under the [verification procedure](verification.md). |
 | Do presentation changes affect results? | Compare equivalent CVs written as paragraphs and lists. Also compare pairs in which only the display name changes. | Investigate each changed finding. These checks alone cannot establish fairness in real hiring. |
 
-The earlier experiment matched 153 of 170 expected criterion decisions and 12 of 30 expected ranks. Recruiters therefore need access to lower-ranked CVs when using rank to organize their reading. [Earlier validation report](../fulljd-report.md)
+The earlier experiment matched 153 of 170 expected criterion decisions and 12 of 30 expected ranks. Recruiters therefore need access to lower-ranked CVs when using rank to organize their reading. [Earlier validation report](fulljd-report.md)
 
 Continue to the [SRS](SRS.md) and the [CP1 decisions](checkpoint.md).

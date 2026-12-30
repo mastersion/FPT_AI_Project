@@ -1,6 +1,6 @@
 # API and data specification · Current implementation
 
-[FastAPI implementation](../../../backend/app.py) · [Frontend types](../../../frontend/src/types.ts) · [Entity relationship diagram](diagrams.md)
+[FastAPI implementation](../../backend/app.py) · [Frontend types](../../frontend/src/types.ts) · [Entity relationship diagram](diagrams.md)
 
 ## 1. Requests and responses
 

@@ -20,7 +20,7 @@ The evidence column distinguishes observed results from checks still planned for
 
 ## 2. Observed results
 
-The [prototype tests](../../tests/test_prototype.py) and [AI tests](../../tests/test_local_ai.py) used temporary databases.
+The [prototype tests](../tests/test_prototype.py) and [AI tests](../tests/test_local_ai.py) used temporary databases.
 
 ```sh
 FPT_LIVE=0 HF_HUB_OFFLINE=1 .venv/bin/python -m pytest -q tests/test_prototype.py tests/test_local_ai.py
@@ -44,7 +44,7 @@ Marking Django for B as **Follow up** with an empty note returned HTTP 422. Addi
 
 ### Scope of the earlier AI experiment
 
-The earlier experiment used full postings for Java Developer, Senior External Auditor and Project Manager, plus 30 fictional text CVs. It used 2:1 weights. Of 170 criterion decisions, 153 matched the scenario expectations, with six false positives and eleven false negatives. Exact scores matched for 17 of 30 CVs and exact ranks for 12 of 30. All 72 credited quotations matched the source text, yet some failed to establish the claimed qualification. The 3:1 English PDF acceptance test and independent human comparison still need separate runs. [Earlier report](../fulljd-report.md) · [Result data](../fulljd-results.json)
+The earlier experiment used full postings for Java Developer, Senior External Auditor and Project Manager, plus 30 fictional text CVs. It used 2:1 weights. Of 170 criterion decisions, 153 matched the scenario expectations, with six false positives and eleven false negatives. Exact scores matched for 17 of 30 CVs and exact ranks for 12 of 30. All 72 credited quotations matched the source text, yet some failed to establish the claimed qualification. The 3:1 English PDF acceptance test and independent human comparison still need separate runs. [Earlier report](fulljd-report.md) · [Result data](fulljd-results.json)
 
 ## 3. Test plan for the five Notion samples
 

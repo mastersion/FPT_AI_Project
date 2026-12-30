@@ -11,8 +11,8 @@ Recruiters need to **apply the same criteria to every CV for a job and trace eac
 | [Team Charter and task board](https://app.notion.com/p/4447ef9fcc5f80f09165ec7503063ff8) | Compare CVs against each job description (JD) across industries. Process CVs only and leave hiring decisions to people. |
 | [Requirements · Draft v0, December 29](https://app.notion.com/p/4457ef9fcc5f81129346f3fddfca59d8) | Use confirmed requirements as team objectives. FR1–FR8 belong to Stage 1 and FR9 to Stage 2. Where open questions conflict with the table, use the stage and status in the table. |
 | [Sample JDs](https://app.notion.com/p/4457ef9fcc5f8149af5fd57254ca1e9b) | Design tests around five English summaries of closed postings. JD1 and JD2 came from FPT sites. JD3–JD5 came from aggregators. |
-| [Original project intent](../../intend.md) · [Run instructions](../../README.md) | Account for rubric approval, versioning, later submissions, reviewer corrections and local use by one person. |
-| [Backend](../../backend/app.py) · [User interface](../../frontend/src/main.tsx) · [Earlier experiment](../fulljd-report.md) | Check what the prototype implements and what the earlier experiment measured. Record its sample and weights separately. |
+| [Original project intent](../intend.md) · [Run instructions](../README.md) | Account for rubric approval, versioning, later submissions, reviewer corrections and local use by one person. |
+| [Backend](../backend/app.py) · [User interface](../frontend/src/main.tsx) · [Earlier experiment](fulljd-report.md) | Check what the prototype implements and what the earlier experiment measured. Record its sample and weights separately. |
 | SDLC workflow in the supplied photograph | Identify each stage’s inputs, deliverables, review questions and proposed approvers. The documentation covers intake through design. |
 
 ## Demonstration

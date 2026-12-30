@@ -6,19 +6,19 @@ Draft 0.1 · CP3 review · [SRS](../SRS.md) · [Architecture and flows](diagrams
 
 The recruiter opens the React app in a browser on one computer. FastAPI serves static files and the API from the same origin at `127.0.0.1:8123`. Ollama listens at `127.0.0.1:11434`. The local SQLite database stores application materials and review records. PostgreSQL belongs to a separate development environment. Notion supplies the team requirements during planning. The application runs independently of Notion.
 
-The recruiter approves the rubric and verifies evidence. The model proposes criteria and quotations in a constrained format. The server validates citations and calculates scores and ranks. Follow the [run instructions](../../../README.md) when preparing a new environment.
+The recruiter approves the rubric and verifies evidence. The model proposes criteria and quotations in a constrained format. The server validates citations and calculates scores and ranks. Follow the [run instructions](../../README.md) when preparing a new environment.
 
 ## 2. Component responsibilities
 
 | Component | Responsibilities | Requirements |
 |---|---|---|
-| [App and Applicant](../../../frontend/src/main.tsx) | Select the job and version, display totals, filter results and retain the selected CV number. Use the server's ranks. | FR6, FR8 |
-| [Editor and UploadPanel](../../../frontend/src/panels.tsx) | Edit and approve the JD rubric, upload files sequentially and track progress. | FR1–FR3 |
-| [Detail and ReviewForm](../../../frontend/src/panels.tsx) | Compare findings with sources, search for evidence and save reviewer decisions and reasons. | FR7, EX2 |
-| [FastAPI](../../../backend/app.py) | Validate input and versions, manage write transactions, select the evaluation method and compute scores and ranks. | FR3, FR5, FR8, EX1–EX3 |
-| [Rule engine](../../../backend/engine.py) | Extract document text, match keywords, aliases and explicit durations, and suggest similar evidence. | FR3, FR7, NFR5 |
-| [Local AI](../../../backend/local_ai.py) | Structure JDs, assess CVs by criterion, identify the model and validate quotations. | FR2, FR4, FR7, NFR1 |
-| [Validation code](../../../validation/full_run.py) | Run the earlier full-JD experiment on a separate sample. The independent human comparison has its own protocol. | NFR5 |
+| [App and Applicant](../../frontend/src/main.tsx) | Select the job and version, display totals, filter results and retain the selected CV number. Use the server's ranks. | FR6, FR8 |
+| [Editor and UploadPanel](../../frontend/src/panels.tsx) | Edit and approve the JD rubric, upload files sequentially and track progress. | FR1–FR3 |
+| [Detail and ReviewForm](../../frontend/src/panels.tsx) | Compare findings with sources, search for evidence and save reviewer decisions and reasons. | FR7, EX2 |
+| [FastAPI](../../backend/app.py) | Validate input and versions, manage write transactions, select the evaluation method and compute scores and ranks. | FR3, FR5, FR8, EX1–EX3 |
+| [Rule engine](../../backend/engine.py) | Extract document text, match keywords, aliases and explicit durations, and suggest similar evidence. | FR3, FR7, NFR5 |
+| [Local AI](../../backend/local_ai.py) | Structure JDs, assess CVs by criterion, identify the model and validate quotations. | FR2, FR4, FR7, NFR1 |
+| [Validation code](../../validation/full_run.py) | Run the earlier full-JD experiment on a separate sample. The independent human comparison has its own protocol. | NFR5 |
 
 ## 3. Architecture decisions and consequences
 
@@ -42,7 +42,7 @@ When reviewers request similar evidence, the search combines TF-IDF with a cache
 
 SQLite writes begin with `BEGIN IMMEDIATE`. Creating a rubric version and reassessing existing applications share one transaction. Model inference runs inside the write transaction, so long requests can block other writes. The database lock timeout is 60 seconds and the model request timeout is 180 seconds.
 
-Run one demo batch at a time given the [earlier lock timeout](../../fulljd-report.md). For higher throughput, consider preparing results outside the write transaction and rechecking the rubric version immediately before committing.
+Run one demo batch at a time given the [earlier lock timeout](../fulljd-report.md). For higher throughput, consider preparing results outside the write transaction and rechecking the rubric version immediately before committing.
 
 ## 4. Failure handling and operational limits
 
