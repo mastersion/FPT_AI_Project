@@ -1,5 +1,7 @@
 # Design diagrams · Current prototype
 
+> **Repository status (2026-12-30):** Implementation has not started in this repository. Descriptions of a prototype, supported behavior, test results and experiments below refer to material that is not included here. They cannot be reproduced from this repository; treat the behavior as planned until it is implemented and verified.
+
 [Components and decisions](SAD.md) · [Data contracts](api-data.md) · [Review screens](ui-ux.md)
 
 ## 1. Runtime and data flow

@@ -1,5 +1,7 @@
 # Business Requirements Document · CV screening support
 
+> **Repository status (2026-12-30):** Implementation has not started in this repository. Descriptions of a prototype, supported behavior, test results and experiments below refer to material that is not included here. They cannot be reproduced from this repository; treat the behavior as planned until it is implemented and verified.
+
 FPT TEAM 3 · Draft 0.1 · CP1 review · [Project intent and sources](intend.md)
 
 ## 1. Business problem and objective

@@ -1,5 +1,7 @@
 # AI Recruitment Screening Assistant · Project intent
 
+> **Repository status (2026-12-30):** Implementation has not started in this repository. Descriptions of a prototype, supported behavior, test results and experiments below refer to material that is not included here. They cannot be reproduced from this repository; treat the behavior as planned until it is implemented and verified.
+
 FPT TEAM 3 · 2026-12-30 · Review draft 0.1
 
 Recruiters need to **apply the same criteria to every CV for a job and trace each awarded point to the applicant’s own words**. Missing evidence leaves a question for the recruiter. It does not establish that an applicant lacks a skill. The recruiter decides who moves forward.

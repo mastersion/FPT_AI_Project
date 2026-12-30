@@ -1,5 +1,7 @@
 # Software Requirements Specification · CV evidence assessment
 
+> **Repository status (2026-12-30):** Implementation has not started in this repository. Descriptions of a prototype, supported behavior, test results and experiments below refer to material that is not included here. They cannot be reproduced from this repository; treat the behavior as planned until it is implemented and verified.
+
 FPT TEAM 3 · Draft 0.1 · CP2 review · [BRD](BRD.md) · [Original Notion requirements](https://app.notion.com/p/4457ef9fcc5f81129346f3fddfca59d8)
 
 The functional requirements (FR) and nonfunctional requirements (NFR) retain the team's identifiers. The acceptance criteria translate those requirements into proposed tests. EX identifies extensions from the local design and implementation. The implementation column reflects code inspection. See the [verification record](verification.md) for observed test results.

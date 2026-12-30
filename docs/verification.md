@@ -1,5 +1,7 @@
 # Verification record and acceptance tests · CP4
 
+> **Repository status (2026-12-30):** Implementation has not started in this repository. Descriptions of a prototype, supported behavior, test results and experiments below refer to material that is not included here. They cannot be reproduced from this repository; treat the behavior as planned until it is implemented and verified.
+
 2026-12-30 · FPT TEAM 3 · [Requirements](SRS.md) → [Design](design/SAD.md) → [Review decisions](checkpoint.md)
 
 ## 1. Requirements traceability

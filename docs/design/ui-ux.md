@@ -1,5 +1,7 @@
 # UI/UX design · Comparing CVs and checking evidence
 
+> **Repository status (2026-12-30):** Implementation has not started in this repository. Descriptions of a prototype, supported behavior, test results and experiments below refer to material that is not included here. They cannot be reproduced from this repository; treat the behavior as planned until it is implemented and verified.
+
 Draft 0.1 · [SRS](../SRS.md) · [Dashboard code](../../frontend/src/main.tsx) · [Panel code](../../frontend/src/panels.tsx)
 
 These wireframes build on the current job editor, comparison table and detail panel. The 3:1 weighting guidance, raw points and side-by-side summaries of strengths and gaps are proposed improvements. The figures come from the [temporary database test](../verification.md).
